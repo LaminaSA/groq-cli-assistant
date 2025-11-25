@@ -17,17 +17,18 @@ Built for learning **LLM APIs**, **prompting**, and **Python CLI interaction loo
 
 ## 📁 Project Structure
 
-groq-cli-assistant/
+```
+project-name/
 │
 ├── src/
-│ └── cli.py # main Python script
+│   └── cli.py
 │
-├── .gitignore
 ├── README.md
-├── requirements.txt
----
+├── .gitignore
+└── requirements.txt
+```
 
-_____________________________________________________________________________________________________________________
+___
 
 ## ▶️ How to Run Locally
 
@@ -36,6 +37,7 @@ ________________________________________________________________________________
 ```bash
 git clone https://github.com/LaminaSA/groq-cli-assistant.git
 cd groq-cli-assistant
+```
 
 ### 2. **Create and activate a virtual environment** 
 
@@ -55,9 +57,11 @@ with your key
 ### 5. *Run the assistant*
 python src/cli.py
 
-_____________________________________________________________________________________________________________________
+___
 
-💬 Example interaction
+### 💬 Example interaction
+
+```bash
 Groq CLI Assistant
 Type 'q', 'quit', or 'exit' to end the session.
 
@@ -65,18 +69,19 @@ Ask the AI something: how do I make a curry using mango chutney?
 AI reply:
 
 You can make a delicious mango chutney curry by...
-_____________________________________________________________________________________________________________________
+```
+___
 
-How It Works
+### How It Works
 Takes user input via Python's input()
 Sends it as a message to Groq.chat.completions.create()
 Reads the model’s response
 Prints formatted output back to the user
 Loops until the user quits
 
-_____________________________________________________________________________________________________________________
+___
 
-🚀 Future Improvements (Planned)
+### 🚀 Future Improvements (Planned)
 Add streaming responses
 Add logging and timestamps
 Build a simple Tkinter or TUI interface
@@ -84,9 +89,9 @@ Allow model selection (llama-3.1-70b, mixtral-8x7b, etc.)
 Add memory (conversation history)
 Create a packaged install (pip install groq-cli-assistant)
 
-_____________________________________________________________________________________________________________________
+___
 
-📚 Learning Goals & Outcomes
+### 📚 Learning Goals & Outcomes
 This project was built to learn and demonstrate:
 Calling LLM APIs from Python
 Handling model responses safely
