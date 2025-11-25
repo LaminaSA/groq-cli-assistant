@@ -41,21 +41,24 @@ cd groq-cli-assistant
 
 ### 2. **Create and activate a virtual environment** 
 
+```bash
 python3 -m venv .venv
 source .venv/bin/activate   # macOS/Linux
+```
 
 ### 3. **Install Dependencies**
 
-pip install -r requirements.txt
+`pip install -r requirements.txt`
 
-### 4. **Add your API key**
+### 4. **Add your Groq API key**
 
-Open src/cli.py and replace:
+Open `src/cli.py` and replace:
+```bash
 client = Groq(api_key="YOUR_API_KEY_HERE")
 with your key
-
+```
 ### 5. *Run the assistant*
-python src/cli.py
+`python src/cli.py`
 
 ___
 
@@ -73,31 +76,31 @@ You can make a delicious mango chutney curry by...
 ___
 
 ### How It Works
-Takes user input via Python's input()
-Sends it as a message to Groq.chat.completions.create()
-Reads the model’s response
-Prints formatted output back to the user
-Loops until the user quits
+* Takes user input via Python's input()
+* Sends it as a message to Groq.chat.completions.create()
+* Reads the model’s response
+* Prints formatted output back to the user
+* Loops until the user quits
 
 ___
 
 ### 🚀 Future Improvements (Planned)
-Add streaming responses
-Add logging and timestamps
-Build a simple Tkinter or TUI interface
-Allow model selection (llama-3.1-70b, mixtral-8x7b, etc.)
-Add memory (conversation history)
-Create a packaged install (pip install groq-cli-assistant)
+* Add streaming responses
+* Add logging and timestamps
+* Build a simple Tkinter or TUI interface
+* Allow model selection (llama-3.1-70b, mixtral-8x7b, etc.)
+* Add memory (conversation history)
+* Create a packaged install (pip install groq-cli-assistant)
 
 ___
 
 ### 📚 Learning Goals & Outcomes
 This project was built to learn and demonstrate:
-Calling LLM APIs from Python
-Handling model responses safely
-Structuring a real-world project folder
-Writing maintainable CLI tools
-Following GitHub best practices (README, .gitignore, version control)
+* Calling LLM APIs from Python
+* Handling model responses safely
+* Structuring a real-world project folder
+* Writing maintainable CLI tools
+* Following GitHub best practices (README, .gitignore, version control)
 
 
 
